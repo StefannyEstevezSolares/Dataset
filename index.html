@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arepas Tech</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🥙 Arepas Tech</h1>
+            <p>Tradición + Tecnología</p>
+
+            <a
+                class="button whatsapp"
+                href="https://wa.me/573001234567"
+                target="_blank"
+            >
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h2>Arepas artesanales a domicilio en Bogotá</h2>
+            <p>Escoge tus favoritas y realiza tu pedido en pocos segundos.</p>
+        </section>
+
+        <section>
+            <h2>Menú</h2>
+
+            <div id="products" class="products">
+                <!-- JavaScript genera las tarjetas -->
+            </div>
+        </section>
+
+        <section id="cart" class="cart">
+
+            <h2>Tu pedido</h2>
+
+            <div id="cart-items">
+                <p>Tu carrito está vacío.</p>
+            </div>
+
+            <h3>
+                Total:
+                <span id="total">$0</span>
+            </h3>
+
+        </section>
+
+        <section>
+
+            <h2>Datos del cliente</h2>
+
+            <form id="order-form">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Nombre"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="address"
+                    placeholder="Dirección"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Teléfono"
+                    required
+                >
+
+                <button
+                    type="submit"
+                    id="send-order"
+                    class="button"
+                >
+                    Enviar pedido
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Arepas Tech · Bogotá, Colombia</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
